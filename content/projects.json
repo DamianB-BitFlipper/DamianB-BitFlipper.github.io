@@ -20,28 +20,28 @@
       "repositories": {
         "nodes": [
           {
-            "name": "verifiers",
-            "description": "Our library for RL environments + evals",
-            "stargazerCount": 4819,
-            "primaryLanguage": {
-              "name": "Python"
-            },
-            "updatedAt": "2026-11-29",
-            "url": "https://github.com/PrimeIntellect-ai/verifiers",
-            "homepageUrl": "",
-            "repositoryTopics": {
-              "nodes": []
-            }
-          },
-          {
             "name": "proton-drive-sync",
             "description": "Local folders, automatically synced to Proton Drive. (Unofficial Sync Client)",
             "stargazerCount": 690,
             "primaryLanguage": {
               "name": "TypeScript"
             },
-            "updatedAt": "2026-11-25",
+            "updatedAt": "2026-11-30",
             "url": "https://github.com/DamianB-BitFlipper/proton-drive-sync",
+            "homepageUrl": "",
+            "repositoryTopics": {
+              "nodes": []
+            }
+          },
+          {
+            "name": "verifiers",
+            "description": "Our library for RL environments + evals",
+            "stargazerCount": 4817,
+            "primaryLanguage": {
+              "name": "Python"
+            },
+            "updatedAt": "2026-11-30",
+            "url": "https://github.com/PrimeIntellect-ai/verifiers",
             "homepageUrl": "",
             "repositoryTopics": {
               "nodes": []
