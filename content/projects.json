@@ -22,11 +22,11 @@
           {
             "name": "verifiers",
             "description": "Our library for RL environments + evals",
-            "stargazerCount": 4828,
+            "stargazerCount": 4834,
             "primaryLanguage": {
               "name": "Python"
             },
-            "updatedAt": "2026-12-03",
+            "updatedAt": "2026-12-05",
             "url": "https://github.com/PrimeIntellect-ai/verifiers",
             "homepageUrl": "",
             "repositoryTopics": {
