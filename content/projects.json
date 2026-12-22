@@ -22,13 +22,27 @@
           {
             "name": "verifiers",
             "description": "Our library for RL environments + evals",
-            "stargazerCount": 4889,
+            "stargazerCount": 4894,
             "primaryLanguage": {
               "name": "Python"
             },
-            "updatedAt": "2026-12-20",
+            "updatedAt": "2026-12-22",
             "url": "https://github.com/PrimeIntellect-ai/verifiers",
             "homepageUrl": "",
+            "repositoryTopics": {
+              "nodes": []
+            }
+          },
+          {
+            "name": "magit-pre-commit.el",
+            "description": "Emacs: pre-commit integration for Magit.",
+            "stargazerCount": 42,
+            "primaryLanguage": {
+              "name": "Emacs Lisp"
+            },
+            "updatedAt": "2026-12-22",
+            "url": "https://github.com/DamianB-BitFlipper/magit-pre-commit.el",
+            "homepageUrl": null,
             "repositoryTopics": {
               "nodes": []
             }
@@ -146,20 +160,6 @@
             },
             "updatedAt": "2026-09-06",
             "url": "https://github.com/DamianB-BitFlipper/dynamic-load-bench",
-            "homepageUrl": null,
-            "repositoryTopics": {
-              "nodes": []
-            }
-          },
-          {
-            "name": "magit-pre-commit.el",
-            "description": "Emacs: pre-commit integration for Magit.",
-            "stargazerCount": 41,
-            "primaryLanguage": {
-              "name": "Emacs Lisp"
-            },
-            "updatedAt": "2026-09-05",
-            "url": "https://github.com/DamianB-BitFlipper/magit-pre-commit.el",
             "homepageUrl": null,
             "repositoryTopics": {
               "nodes": []
